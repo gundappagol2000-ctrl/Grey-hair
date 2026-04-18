@@ -1,0 +1,8 @@
+# GreyHair.in — robots.txt
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://greyhair.in/sitemap.xml
