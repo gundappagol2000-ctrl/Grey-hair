@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GreyHair.in — Complete Setup & Deployment Guide
 
 Science-backed grey hair reversal platform.
@@ -292,3 +293,7 @@ Founder: Abhishek G
 Phone: 8970521088
 Location: Indiranagar, Bengaluru
 Domain: https://greyhair.in
+=======
+# Grey-hair
+Full-stack hair care platform with booking, admin dashboard, and AI support
+>>>>>>> 6edf57d698d9d6762e4afec650f39fc6e460f408
